@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Marcel Portfolio</title>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <style>
+    @keyframes float-scale {
+      0%, 100% { transform: translateY(0) scale(1); }
+      50% { transform: translateY(-5px) scale(1.02); }
+    }
+    .animate-float-scale {
+      animation: float-scale 3s ease-in-out infinite;
+    }
+  </style>
+</head>
+
+<body class="bg-white text-gray-800">
+
+<nav class="bg-yellow-600 shadow-md fixed w-full z-50 h-32">
+  <div class="container mx-auto flex justify-between items-center py-4 px-6">
+
+    <div class="flex items-center space-x-4">
+      <h1 class="font-bold text-3xl text-gray-900">
+        <i class="fas fa-camera-retro mr-2"></i>Marcel
+      </h1>
+
+      <div class="flex space-x-2">
+        <button onclick="setTheme('green')" class="w-5 h-5 bg-green-500 rounded-full"></button>
+        <button onclick="setTheme('red')" class="w-5 h-5 bg-red-500 rounded-full"></button>
+        <button onclick="setTheme('yellow')" class="w-5 h-5 bg-yellow-400 rounded-full"></button>
+        <button onclick="setTheme('white')" class="w-5 h-5 bg-gray-300 border rounded-full"></button>
+      </div>
+    </div>
+
+    <ul class="flex space-x-6 text-gray-900 font-medium">
+      <li><a href="#home"><i class="fas fa-home mr-1"></i>Home</a></li>
+      <li><a href="#about"><i class="fas fa-user mr-1"></i>About</a></li>
+      <li><a href="#services"><i class="fas fa-cogs mr-1"></i>Services</a></li>
+      <li><a href="#portfolio"><i class="fas fa-briefcase mr-1"></i>Portfolio</a></li>
+      <li><a href="#blog"><i class="fas fa-blog mr-1"></i>Blog</a></li>
+      <li><a href="#contact"><i class="fas fa-envelope mr-1"></i>Contact</a></li>
+    </ul>
+
+  </div>
+</nav>
+
+<section id="home" class="bg-yellow-300 pt-32">
+  <div class="container mx-auto flex flex-col md:flex-row items-center justify-between py-16 px-6">
+    <div class="md:w-1/2">
+      <h2 class="text-3xl font-bold mb-4">
+        <i class="fas fa-star mr-2"></i>My name is Marcel.
+      </h2>
+      <p class="text-xl mb-6">I am a Photographer & Creative Designer</p>
+      <a href="#about" class="theme-btn bg-gray-900 text-white px-6 py-2 rounded">About Me</a>
+    </div>
+
+    <div class="md:w-1/2 mt-8 md:mt-0 flex justify-center">
+      <img src="marcel.jfif" class="rounded-lg shadow-lg animate-float-scale">
+    </div>
+  </div>
+</section>
+
+<section id="about" class="py-16">
+  <div class="container mx-auto text-center px-6">
+    <h2 class="text-3xl font-bold mb-6">About Me</h2>
+    <p class="max-w-3xl mx-auto mb-6">
+      I am Marcel, a passionate photographer and creative designer.
+    </p>
+    <a href="#services" class="theme-btn border px-4 py-2 rounded">Show My Skills</a>
+    
+  </div>
+  
+</section>
+
+<section id="services" class="py-16 bg-gray-100">
+  <div class="container mx-auto px-6">
+    <h2 class="text-3xl text-center mb-10">Our Services</h2>
+
+    <div class="grid md:grid-cols-3 gap-6">
+      <div class="p-4 bg-white rounded shadow hover:scale-105 transition">
+        <i class="fas fa-laptop-code text-yellow-400 text-2xl"></i>
+        <h3 class="font-bold mt-2">Website Design</h3>
+        <h3 class="font-bold mt-2">Lorem ipsum dolor sit amet consectetur adipisicing elit. Autem sapiente 
+          accusamus hic nisi aliquam deleniti. Eos earum exercitationem 
+          .</h3>
+      </div>
+
+      <div class="p-4 bg-white rounded shadow hover:scale-105 transition">
+        <i class="fas fa-paper-plane text-yellow-400 text-2xl"></i>
+        <h3 class="font-bold mt-2">Email Marketing</h3>
+        <h3 class="font-bold mt-2">Lorem ipsum dolor sit amet consectetur adipisicing elit. Autem sapiente 
+          accusamus hic nisi aliquam deleniti. Eos earum exercitationem 
+          .</h3>
+      </div>
+
+      <div class="p-4 bg-white rounded shadow hover:scale-105 transition">
+        <i class="fas fa-chart-line text-yellow-400 text-2xl"></i>
+        <h3 class="font-bold mt-2">Analytics</h3>
+        <h3 class="font-bold mt-2">Lorem ipsum dolor sit amet consectetur adipisicing elit. Autem sapiente 
+          accusamus hic nisi aliquam deleniti. Eos earum exercitationem 
+          .</h3>
+      </div>
+
+      <div class="p-4 bg-white rounded shadow hover:scale-105 transition">
+      <i class="fas fa-diagram-project text-yellow-400 text-2xl"></i>
+        <h3 class="font-bold mt-2">Chain management</h3>
+        <h3 class="font-bold mt-2">Lorem ipsum dolor sit amet consectetur adipisicing elit. Autem sapiente 
+          accusamus hic nisi aliquam deleniti. Eos earum exercitationem 
+          i.</h3>
+      </div>
+
+      <div class="p-4 bg-white rounded shadow hover:scale-105 transition">
+        <i class="fas fa-network-wired text-yellow-400 text-2xl"></i>
+        <h3 class="font-bold mt-2">Channel Management</h3>
+        <h3 class="font-bold mt-2">Lorem ipsum dolor sit amet consectetur adipisicing elit. Autem sapiente 
+          accusamus hic nisi aliquam deleniti. Eos earum exercitationem 
+          .</h3>
+      </div>
+
+      <div class="p-4 bg-white rounded shadow hover:scale-105 transition">
+        <i class="fas fa-code-branch text-yellow-400 text-2xl"></i>
+        <h3 class="font-bold mt-2">Devops Embedded</h3>
+        <h3 class="font-bold mt-2">Lorem ipsum dolor sit amet consectetur adipisicing elit. Autem sapiente 
+          accusamus hic nisi aliquam deleniti. Eos earum exercitationem 
+          .</h3>
+      </div>
+
+      <div class="p-4 bg-white rounded shadow hover:scale-105 transition">
+        <i class="fas fa-brain text-yellow-400 text-2xl"></i>
+        <h3 class="font-bold mt-2">Machine learning</h3>
+        <h3 class="font-bold mt-2">Lorem ipsum dolor sit amet consectetur adipisicing elit. Autem sapiente 
+          accusamus hic nisi aliquam deleniti. Eos earum exercitationem 
+          .</h3>
+      </div>
+
+      <div class="p-4 bg-white rounded shadow hover:scale-105 transition">
+       <i class="fas fa-pencil-ruler text-yellow-400 text-2xl"></i>
+        <h3 class="font-bold mt-2">UI/UX professsionalism</h3>
+        <h3 class="font-bold mt-2">Lorem ipsum dolor sit amet consectetur adipisicing elit. Autem sapiente 
+          accusamus hic nisi aliquam deleniti. Eos earum exercitationem 
+          .</h3>
+      </div>
+
+      
+      <div class="p-4 bg-white rounded shadow hover:scale-105 transition">
+        <i class="fas fa-server text-yellow-400 text-2xl"></i>
+        <h3 class="font-bold mt-2">System Administration</h3>
+        <h3 class="font-bold mt-2">Lorem ipsum dolor sit amet consectetur adipisicing elit. Autem sapiente 
+          accusamus hic nisi aliquam deleniti. Eos earum exercitationem 
+          .</h3>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="portfolio" class="py-16 text-center">
+  <h2 class="text-3xl mb-6">Portfolio</h2>
+  <div class="grid md:grid-cols-3 gap-6 px-6">
+    <img src="marcel.jfif" class="rounded shadow animate-float-scale">
+    <img src="marcel.jfif" class="rounded shadow animate-float-scale">
+    <img src="marcel.jfif" class="rounded shadow animate-float-scale">
+  </div>
+</section>
+
+<section id="contact" class="py-16 text-center">
+  <h2 class="text-3xl mb-6">Contact</h2>
+  <form class="max-w-xl mx-auto flex flex-col gap-4 px-6">
+    <input class="border p-3 rounded" placeholder="Name">
+    <input class="border p-3 rounded" placeholder="Email">
+    <textarea class="border p-3 rounded"></textarea>
+    <button class="theme-btn bg-yellow-400 px-6 py-2 rounded">Send</button>
+  </form>
+</section>
+
+<footer class="bg-gray-900 text-white py-6">
+  <div class="container mx-auto flex flex-col md:flex-row justify-between items-center px-6">
+    
+    <p class="mb-4 md:mb-0">© 2026 Marcel Portfolio</p>
+
+    <div class="flex space-x-6 text-xl mb-4 md:mb-0">
+      <a href="https://www.facebook.com"><i class="fab fa-facebook-f hover:text-blue-600"></i></a>
+      <a href="https://twitter.com"><i class="fab fa-twitter hover:text-sky-500"></i></a>
+      <a href="https://www.linkedin.com"><i class="fab fa-linkedin-in hover:text-blue-700"></i></a>
+      <a href="https://www.instagram.com"><i class="fab fa-instagram hover:text-pink-500"></i></a>
+      <a href="https://www.apple.com"> <i class="fab fa-apple hover:text-pink-500"></i></a>
+      <a href="https://www.chrome.com"> <i class="fab fa-chrome hover:text-yellow-700"></i></a>
+      <a href="https://www.firefox.com"> <i class="fab fa-firefox hover:text-pink-500"></i></a>
+      <a href="https://www.opera.com"> <i class="fab fa-opera hover:text-red-500"></i></a>
+      <a href="https://www.microsoft.com"> <i class="fab fa-microsoft hover:text-blue-500"></i></a>
+      <a href="https://www.edge.com"> <i class="fab fa-edge hover:text-blue-500"></i></a>
+    </div>
+
+    <a href="#home" class="theme-btn bg-yellow-400 text-black px-4 py-2 rounded">
+      <i class="fas fa-arrow-up mr-1"></i>Top
+    </a>
+
+  </div>
+</footer>
+
+<script>
+function setTheme(color) {
+  const body = document.body;
+  const buttons = document.querySelectorAll(".theme-btn");
+
+  let bg, text, btn;
+
+  switch(color){
+    case "green":
+      bg="bg-green-100"; text="text-green-900"; btn="bg-green-500 text-white"; break;
+    case "red":
+      bg="bg-red-100"; text="text-red-900"; btn="bg-red-500 text-white"; break;
+    case "yellow":
+      bg="bg-yellow-100"; text="text-yellow-900"; btn="bg-yellow-400 text-black"; break;
+    default:
+      bg="bg-white"; text="text-gray-800"; btn="bg-gray-900 text-white";
+  }
+
+  body.className = bg + " " + text;
+
+  buttons.forEach(b=>{
+    b.className = "theme-btn px-6 py-2 rounded " + btn;
+  });
+}
+</script>
+
+</body>
+</html>
+
+
+
+
